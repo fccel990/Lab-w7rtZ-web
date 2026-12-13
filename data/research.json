@@ -25,26 +25,6 @@
     {
       "title": "Omics data analysis",
       "icon": "Data analysis"
-    },
-    {
-      "title": "1",
-      "icon": "Lab printer"
-    },
-    {
-      "title": "2",
-      "icon": "Mass spectrometer"
-    },
-    {
-      "title": "3",
-      "icon": "Protein"
-    },
-    {
-      "title": "4",
-      "icon": "Liquid chromatograph"
-    },
-    {
-      "title": "5",
-      "icon": "Microscope"
     }
   ],
   "linesTitle": "Questions we work on",
