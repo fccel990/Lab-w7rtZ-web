@@ -99,7 +99,7 @@ content:
             label: Icon
             type: select
             options:
-              values: [Flask, Instrument, Nanomaterial, Sample preparation, Data analysis]
+              values: [Flask, Instrument, Nanomaterial, Sample preparation, Data analysis, Microscope, Mass spectrometer, DNA, Protein, Liquid chromatograph, Lab printer]
       - { name: linesTitle, label: Research lines - section title, type: string }
       - name: lines
         label: Research lines (order = order on the web)
