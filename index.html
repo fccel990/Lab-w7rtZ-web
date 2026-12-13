@@ -183,7 +183,7 @@ h2.sh{font-size:1.7rem;margin-bottom:1.2rem}
 .info p{margin:.2rem 0 1rem;color:var(--muted)}.info b{color:var(--text);display:block}
 .ph{height:320px;border-radius:16px;display:grid;place-items:center;text-align:center;color:var(--muted);padding:1rem;background:linear-gradient(135deg,var(--accent-soft),var(--surface));border:1px solid var(--line)}
 footer{position:relative;border-top:1px solid var(--line);color:var(--muted);font-size:.9rem;padding:2rem 0}
-@media (max-width:760px){.row,.row.alt,.nw.has,.nw.nf,.nw.nf.has{grid-template-columns:1fr;gap:1.5rem}.row.alt .rimg{order:0}.row .rimg{min-height:0;height:280px}.nm{display:flex;gap:.7rem;align-items:center;flex-wrap:wrap}.nt{margin:0;flex-direction:row;flex-wrap:wrap}}
+@media (max-width:760px){.nw.has,.nw.nf,.nw.nf.has{grid-template-columns:1fr;gap:1.5rem}.nm{display:flex;gap:.7rem;align-items:center;flex-wrap:wrap}.nt{margin:0;flex-direction:row;flex-wrap:wrap}}
 footer::before{content:"";position:absolute;left:0;right:0;top:-1px;height:3px;background:linear-gradient(90deg,var(--c2),var(--c4),var(--c3),var(--c1))}
 nav a:hover{color:var(--accent)}
 .dv{display:flex;align-items:center;gap:.6rem;margin:3.6rem 0}
@@ -219,6 +219,10 @@ nav a:hover{color:var(--accent)}
 .hiring .hi svg{width:30px;height:30px}
 .hiring h3{font-size:1.3rem;margin:0 0 .25rem}
 .hiring p{margin:0;font-size:.95rem;color:var(--muted)}
+@media (max-width:900px){
+ .rintro,.rintro.noimg,.row,.row.alt,.row.noimg,.row.noimg.alt{grid-template-columns:1fr;gap:1.6rem}
+ .rintro .rimg,.row .rimg,.row.alt .rimg{order:2;min-height:0;height:300px}
+}
 </style>
 </head>
 <body>
