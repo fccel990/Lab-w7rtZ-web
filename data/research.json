@@ -12,7 +12,7 @@
     },
     {
       "title": "Instrumental analysis",
-      "icon": "Instrument"
+      "icon": "Liquid chromatograph"
     },
     {
       "title": "Design of functional nanomaterials",
@@ -24,7 +24,7 @@
     },
     {
       "title": "Omics data analysis",
-      "icon": "Data analysis"
+      "icon": "Mass spectrometer"
     }
   ],
   "linesTitle": "Questions we work on",
