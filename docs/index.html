@@ -359,7 +359,7 @@ addEventListener('hashchange',show);show();
 const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const img=p=>String(p||'').replace(/^\/+/,'');
 const lnk=u=>{u=String(u||'').trim();return !u?'':/^https?:\/\//i.test(u)?u:'https://'+u};
-const get=f=>fetch('/docs/data/'+f+'.json',{cache:'no-cache'}).then(r=>r.json()).catch(()=>({}));
+const get=f=>fetch('/data/'+f+'.json',{cache:'no-cache'}).then(r=>r.json()).catch(()=>({}));
 const mdx=s=>esc(s).replace(/\[([^\]]+)\]\((https?:\/\/[^\s)]+)\)/g,'<a href="$2" target="_blank" rel="noopener">$1</a>').replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/\*(.+?)\*/g,'<i>$1</i>');
 const TC={'Publication':'--c2','Funding':'--c7','Award':'--c3','Event':'--c8','Group':'--c4','Position':'--c6','People':'--c5','Press':'--c1'};
 const chip=x=>`<span class="tg" style="--k:var(${TC[x]||'--accent'})">${esc(x)}</span>`;
