@@ -5,7 +5,7 @@ content:
   - name: news
     label: News
     type: file
-    path: data/news.json
+    path: docs/data/news.json
     format: json
     fields:
       - name: items
@@ -32,7 +32,7 @@ content:
   - name: team
     label: Team
     type: file
-    path: data/team.json
+    path: docs/data/team.json
     format: json
     fields:
       - { name: hiring, label: "Show the Hiring soon! card", type: boolean }
@@ -61,7 +61,7 @@ content:
   - name: publications
     label: Publications
     type: file
-    path: data/publications.json
+    path: docs/data/publications.json
     format: json
     fields:
       - name: items
@@ -80,7 +80,7 @@ content:
   - name: research
     label: Research
     type: file
-    path: data/research.json
+    path: docs/data/research.json
     format: json
     fields:
       - { name: lead, label: Page subtitle (under the title Research), type: string }
@@ -118,7 +118,7 @@ content:
   - name: funding
     label: Funding
     type: file
-    path: data/funding.json
+    path: docs/data/funding.json
     format: json
     fields:
       - name: projects
@@ -143,7 +143,7 @@ content:
   - name: transfer
     label: Technological Transfer
     type: file
-    path: data/transfer.json
+    path: docs/data/transfer.json
     format: json
     fields:
       - name: items
@@ -161,7 +161,7 @@ content:
   - name: technology
     label: Resources
     type: file
-    path: data/technology.json
+    path: docs/data/technology.json
     format: json
     fields:
       - { name: publish, label: Publish this section (Resources page), type: boolean }
