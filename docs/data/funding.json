@@ -32,15 +32,15 @@
   "agencies": [
     {
       "name": "MCIU",
-      "logo": "images/MICIU+AEI.png"
+      "logo": "images/Fund_MICIU+AEI.jpg"
     },
     {
       "name": "MCIU financiada",
-      "logo": "images/miciu-cofinanciadoUE-aei.png"
+      "logo": "images/Fund_MCI+AEI-cofund.png"
     },
     {
       "name": "CSIC Max",
-      "logo": "images/Logo--CSIC-MAX--300ppp--COLOR-1.jpg"
+      "logo": "images/Fund_CSIC-MAX.jpg"
     }
   ]
 }
