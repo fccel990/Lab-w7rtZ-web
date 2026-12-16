@@ -1,0 +1,8 @@
+{
+  "name": "lab-web",
+  "compatibility_date": "2026-12-16",
+  "assets": {
+    "directory": "./docs",
+    "not_found_handling": "404-page"
+  }
+}
