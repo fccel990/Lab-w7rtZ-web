@@ -1,6 +1,6 @@
 media:
   input: docs/images
-  output: docs/images
+  output: images
 content:
   - name: news
     label: News
