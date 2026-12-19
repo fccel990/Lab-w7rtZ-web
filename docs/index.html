@@ -249,10 +249,6 @@ nav a:hover{color:var(--accent)}
 .rv.in{opacity:1;animation:rvIn .65s cubic-bezier(.2,.7,.2,1) backwards}
 @keyframes rvIn{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
 @media (prefers-reduced-motion:reduce){.rv{opacity:1}.rv.in{animation:none}}
-/* 3. page header with the brand molecule as a faint watermark */
-.pagehead{position:relative;overflow:hidden}
-.pagehead::after{content:"";position:absolute;right:-30px;top:50%;transform:translateY(-50%);width:min(620px,62%);aspect-ratio:1100/511;background:url(images/brand-molecule.webp) center/contain no-repeat;opacity:.12;pointer-events:none}
-.pagehead .wrap{position:relative;z-index:1}
 /* 4. typographic hierarchy: larger, darker opening line */
 .pagehead .lead{font-size:1.25rem;line-height:1.55;color:var(--text);text-align:left;max-width:62ch}
 .tc p{text-align:left}
