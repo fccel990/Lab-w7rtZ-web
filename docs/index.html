@@ -223,6 +223,61 @@ nav a:hover{color:var(--accent)}
  .rintro,.rintro.noimg,.row,.row.alt,.row.noimg,.row.noimg.alt{grid-template-columns:1fr;gap:1.6rem}
  .rintro .rimg,.row .rimg,.row.alt .rimg{order:2;min-height:0;height:300px}
 }
+/* ===== DESIGN LAYER ===== */
+/* 1. buttons: one primary, one secondary, green only for "join" */
+.btn{display:inline-flex;align-items:center;gap:.4rem;padding:.78rem 1.5rem;border:1.5px solid var(--accent);transition:transform .2s,box-shadow .2s,background .2s,color .2s,border-color .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 22px -10px rgba(10,111,121,.55)}
+.btn.p{background:var(--accent);border-color:var(--accent);color:#fff}
+.btn.p:hover{background:var(--deep);border-color:var(--deep)}
+.btn.s{background:transparent;color:var(--accent)}
+.btn.s:hover{background:var(--accent-soft)}
+.btn.g{background:#1f9d6b;border-color:#1f9d6b;color:#fff}
+.btn.g:hover{background:#178757;border-color:#178757;box-shadow:0 10px 22px -10px rgba(31,157,107,.6)}
+/* 5. interactions: focus ring, lifted cards, animated link underline */
+:focus-visible{outline:3px solid color-mix(in srgb,var(--accent) 55%,#fff);outline-offset:3px;border-radius:6px}
+.btn:focus-visible,nav a:focus-visible{border-radius:999px}
+.grid.team .card{transition:transform .25s,box-shadow .25s,border-color .25s}
+.grid.team .card:hover,.tc:hover{border-color:color-mix(in srgb,var(--accent) 45%,var(--line));box-shadow:0 16px 36px -14px rgba(23,61,70,.28)}
+.grid.team .card:hover{transform:translateY(-4px)}
+.hiring{transition:transform .25s,box-shadow .25s}
+.hiring:hover{transform:translateY(-3px);box-shadow:0 14px 30px -16px rgba(23,61,70,.3)}
+.lead a,.nw p a,.tc p a,.hiring p a,.rintro p a,.wtxt a,.cols a{text-decoration:none;background:linear-gradient(currentColor,currentColor) 0 100%/0 1.5px no-repeat;transition:background-size .25s}
+.lead a:hover,.nw p a:hover,.tc p a:hover,.hiring p a:hover,.rintro p a:hover,.wtxt a:hover,.cols a:hover{background-size:100% 1.5px;text-decoration:none}
+.pagehead .lead a{text-decoration:underline}
+/* 6. entrance on scroll */
+.rv{opacity:0}
+.rv.in{opacity:1;animation:rvIn .65s cubic-bezier(.2,.7,.2,1) backwards}
+@keyframes rvIn{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1}.rv.in{animation:none}}
+/* 3. page header with the brand molecule as a faint watermark */
+.pagehead{position:relative;overflow:hidden}
+.pagehead::after{content:"";position:absolute;right:-30px;top:50%;transform:translateY(-50%);width:min(620px,62%);aspect-ratio:1100/511;background:url(images/brand-molecule.webp) center/contain no-repeat;opacity:.12;pointer-events:none}
+.pagehead .wrap{position:relative;z-index:1}
+/* 4. typographic hierarchy: larger, darker opening line */
+.pagehead .lead{font-size:1.25rem;line-height:1.55;color:var(--text);text-align:left;max-width:62ch}
+.tc p{text-align:left}
+/* 7. alternating full-width bands */
+main{overflow-x:clip}
+.band{position:relative;isolation:isolate;padding:3.2rem 0}
+.band::before{content:"";position:absolute;z-index:-1;top:0;bottom:0;left:50%;width:100vw;transform:translateX(-50%);background:color-mix(in srgb,var(--accent) 4.5%,var(--bg));border-top:1px solid color-mix(in srgb,var(--accent) 12%,var(--line));border-bottom:1px solid color-mix(in srgb,var(--accent) 12%,var(--line))}
+.band.last{margin-bottom:-5rem;padding-bottom:5rem}
+/* 8. asymmetric home: text on the left, proteins on the right */
+.hero{min-height:max(520px,calc(100svh - 160px))}
+.hero .in{margin:0;text-align:left;max-width:680px}
+.hero h1{font-size:clamp(2.4rem,5.2vw,3.8rem);max-width:none;margin:0}
+.hero p{margin:1.4rem 0 2rem;max-width:54ch;text-align:left}
+.hero .btns{justify-content:flex-start}
+/* 10. photography treatment */
+.ni img,.pi img{border-radius:12px;box-shadow:0 0 0 1px var(--line),0 6px 18px -10px rgba(23,61,70,.25)}
+/* 11. wider canvas for Research and Resources */
+#research .pagehead .wrap,#resources .pagehead .wrap,#research .page,#resources .page{max-width:1228px}
+#research .row{grid-template-columns:minmax(0,480px) minmax(0,1fr)}
+#research .row.alt{grid-template-columns:minmax(0,1fr) minmax(0,480px)}
+#research .row.noimg,#research .row.noimg.alt{grid-template-columns:1fr}
+#research .rintro{grid-template-columns:minmax(0,1fr) minmax(0,500px)}
+@media (max-width:900px){#research .row,#research .row.alt,#research .rintro,#research .rintro.noimg{grid-template-columns:1fr}}
+@media (max-width:760px){.pagehead::after{width:90%;right:-20%;opacity:.08}.hero .in{max-width:none}}
+@media (max-width:600px){.lead,.row p,.nw p,.cols p,.cols li,.rintro p:not(.eb),.tk p,.grid.team .bio{text-align:left}}
 </style>
 </head>
 <body>
@@ -322,7 +377,7 @@ nav a:hover{color:var(--accent)}
 <p class="lead hl" style="margin:0 0 .9rem;font-size:1rem">We welcome enquiries from students interested in research, prospective PhD candidates, visiting researchers and collaborators from academia or industry.</p>
 <p class="lead hl" style="margin:0 0 1.8rem;font-size:1rem">If you would like to work with us, discuss a project or learn more about our research, get in touch by email.</p>
 <p class="lead" style="margin-bottom:4.5rem">Open positions are announced in <a href="#news">News</a>.</p>
-<h2 class="sh">Where to find us</h2>
+<div class="band last"><h2 class="sh">Where to find us</h2>
 <div class="where">
 <div class="wtxt">
 <p><b>Postal address</b>Instituto de Biomedicina y Biotecnología de Cantabria (IBBTEC)<br>C/ Albert Einstein 22 (PCTCAN)<br>39011 Santander, Spain</p>
@@ -332,6 +387,7 @@ nav a:hover{color:var(--accent)}
 <div class="wmedia">
 <div class="ph"><img src="images/building.jpg" alt="Building" style="width:100%;height:100%;object-fit:cover" onerror="this.parentNode.innerHTML='<span>Photo of the building<br><small>(add images/building.jpg)</small></span>'"></div>
 <div class="ph"><iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2896.419822242017!2d-3.8755010239422583!3d43.45183177111234!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd4948512cf9eabb%3A0xed5cd51775cdea23!2sInstituto%20de%20Biomedicina%20y%20Biotecnolog%C3%ADa%20de%20Cantabria%20(IBBTEC)!5e0!3m2!1ses!2ses!4v1795806576616!5m2!1ses!2ses" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+</div>
 </div>
 </div>
 </div></section>
@@ -363,7 +419,15 @@ const get=f=>fetch('data/'+f+'.json',{cache:'no-cache'}).then(r=>r.json()).catch
 const mdx=s=>esc(s).replace(/\[([^\]]+)\]\((https?:\/\/[^\s)]+)\)/g,'<a href="$2" target="_blank" rel="noopener">$1</a>').replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/\*(.+?)\*/g,'<i>$1</i>');
 const TC={'Publication':'--c2','Funding':'--c7','Award':'--c3','Event':'--c8','Group':'--c4','Position':'--c6','People':'--c5','Press':'--c1'};
 const chip=x=>`<span class="tg" style="--k:var(${TC[x]||'--accent'})">${esc(x)}</span>`;
-const set=(id,h)=>{const e=document.getElementById(id);if(e)e.innerHTML=h};
+const RV='.nw,.row,.mt,.tc,.grid.team .card,.pub,.prj,.tk,.rintro,.eb,.year,.past>div,.hiring';
+let rvo=null;
+function reveal(root){
+ if(!('IntersectionObserver' in window)||(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches))return;
+ rvo=rvo||new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');rvo.unobserve(e.target)}}),{threshold:.08,rootMargin:'0px 0px -6% 0px'});
+ (root||document).querySelectorAll(RV).forEach(el=>{if(!el.classList.contains('rv')){el.classList.add('rv');rvo.observe(el)}});
+}
+const set=(id,h)=>{const e=document.getElementById(id);if(e){e.innerHTML=h;reveal(e)}};
+reveal(document);
 const fmt=d=>{const x=new Date(d);return isNaN(x)?'':x.toLocaleDateString('en-US',{month:'short',year:'numeric'})};
 
 get('news').then(d=>{
@@ -436,7 +500,7 @@ get('research').then(d=>{
  let h='';
  if(d.headline||d.intro)h+=`<div class="rintro${d.image?'':' noimg'}"><div class="rtx">${d.subtitle?`<p class="eb">${esc(d.subtitle)}</p>`:''}${d.headline?`<h2>${esc(d.headline)}</h2>`:''}${d.intro?`<p>${mdx(d.intro)}</p>`:''}</div>${d.image?`<div class="rimg"><img src="${esc(img(d.image))}" alt=""></div>`:''}</div>`;
  const ms=d.methods||[];
- if(ms.length)h+=`<div class="msec"><p class="eb">${esc(d.methodsTitle||'What we do')}</p><div class="methods">${ms.map((m,i)=>`<div class="mt" style="--k:var(${KC[i%5]})"><div class="mc"><svg class="mi"><use href="#${IC[m.icon]||'m-flask'}"/></svg></div><p>${esc(m.title)}</p></div>`).join('')}</div></div>`;
+ if(ms.length)h+=`<div class="msec band"><p class="eb">${esc(d.methodsTitle||'What we do')}</p><div class="methods">${ms.map((m,i)=>`<div class="mt" style="--k:var(${KC[i%5]})"><div class="mc"><svg class="mi"><use href="#${IC[m.icon]||'m-flask'}"/></svg></div><p>${esc(m.title)}</p></div>`).join('')}</div></div>`;
  const ls=d.lines||[];
  if(ls.length)h+=`<div class="lsec">${d.linesTitle===''?'':`<p class="eb">${esc(d.linesTitle||'Questions we work on')}</p>`}${ls.map((l,i)=>`<div class="row${i%2?' alt':''}${l.image?'':' noimg'}" style="--k:${C[l.color]||C[A[i%A.length]]}">${l.image?`<div class="rimg"><img src="${esc(img(l.image))}" alt="${esc(l.title)}"></div>`:''}<div class="rtx"><h3>${esc(l.title)}</h3><p>${mdx(l.description)}</p>${l.why?`<p class="why"><b>Why it matters</b>${mdx(l.why)}</p>`:''}</div></div>`).join(dv)}</div>`;
  set('research-body',h);
