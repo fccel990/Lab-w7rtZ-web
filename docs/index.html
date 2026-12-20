@@ -33,9 +33,9 @@ body{margin:0;background:var(--bg);color:var(--text);font:400 1.0625rem/1.65 var
 body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
 a{color:var(--accent)}
 h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.15;margin:0}
-.wrap{max-width:1040px;margin:0 auto;padding:0 1.5rem}
+.wrap{max-width:1228px;margin:0 auto;padding:0 1.5rem}
 header{position:sticky;top:env(safe-area-inset-top,0px);z-index:11;background:var(--bg);border-bottom:1px solid var(--line)}
-.bar{display:flex;align-items:center;justify-content:space-between;gap:.5rem 1rem;padding:.45rem 1.5rem;max-width:1040px;margin:0 auto;flex-wrap:wrap}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:.5rem 1rem;padding:.45rem 1.5rem;max-width:1228px;margin:0 auto;flex-wrap:wrap}
 .brand{display:block;line-height:0}.brand img{height:55px;width:auto;display:block}
 nav{display:flex;gap:.25rem;overflow-x:auto}
 nav a{color:var(--muted);text-decoration:none;font-size:.95rem;font-weight:500;padding:.4rem .75rem;border-radius:999px;white-space:nowrap}
@@ -97,10 +97,9 @@ h2.sh{font-size:1.7rem;margin-bottom:1.2rem}
 .nw h3 a:hover{color:var(--accent);text-decoration:underline}
 .nw p a{color:var(--accent);text-decoration:none}
 .nw p a:hover{text-decoration:underline}.nw p{margin:0;color:var(--muted);font-size:.98rem}
-.page{padding:3.2rem 1.5rem 5rem;max-width:1088px}
+.page{padding:3.2rem 1.5rem 5rem;max-width:1228px}
 .pagehead{padding:4.4rem 0 3.2rem;border-bottom:1px solid color-mix(in srgb,var(--accent) 22%,var(--line));background:radial-gradient(620px 320px at 96% -25%,color-mix(in srgb,var(--c2) 30%,transparent),transparent 72%),radial-gradient(560px 300px at 3% 135%,color-mix(in srgb,var(--c4) 30%,transparent),transparent 72%),radial-gradient(420px 220px at 60% 150%,color-mix(in srgb,var(--c1) 18%,transparent),transparent 75%),color-mix(in srgb,var(--accent) 5%,var(--bg))}
-.pagehead .lead a{color:var(--deep);font-weight:600;text-decoration:underline}
-.pagehead .wrap{max-width:1088px}
+.pagehead .wrap{max-width:1228px}
 .pagehead h1{font-size:clamp(2.5rem,5.6vw,3.9rem);line-height:1.08;letter-spacing:-.015em;margin:0 0 1.3rem}
 .pagehead h1::after{content:"";display:block;width:72px;height:5px;border-radius:5px;margin-top:1.2rem;background:linear-gradient(90deg,var(--c2),var(--c4))}
 .pagehead .lead{margin:0 0 1rem}
@@ -197,6 +196,8 @@ nav a:hover{color:var(--accent)}
 .rintro .eb{margin:0 0 .9rem}
 .rintro{margin-bottom:4.5rem}
 .msec{margin-bottom:4.5rem}
+.msec>.eb{margin-bottom:.7rem}
+.mtag{margin:0 0 2.2rem;font-size:1.15rem;font-weight:700;line-height:1.3;color:var(--text)}
 .lsec>.eb{margin-bottom:2.4rem}
 .rimg{position:relative;min-height:300px}
 .rimg img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
@@ -206,8 +207,8 @@ nav a:hover{color:var(--accent)}
 .row .rtx{align-self:center}
 .methods{display:grid;grid-template-columns:repeat(5,1fr);gap:1.5rem}
 .mt{text-align:center}
-.mc{width:84px;height:84px;margin:0 auto .9rem;border-radius:50%;display:grid;place-items:center;background:color-mix(in srgb,var(--k) 13%,#fff);color:color-mix(in srgb,var(--k) 70%,var(--text));transition:transform .25s}
-.mt:hover .mc{transform:translateY(-3px) scale(1.05)}
+.mc{width:84px;height:84px;margin:0 auto .9rem;border-radius:50%;display:grid;place-items:center;background:color-mix(in srgb,var(--k) 13%,#fff);color:color-mix(in srgb,var(--k) 70%,var(--text));transition:transform .25s,background-color .25s,color .25s,box-shadow .25s}
+.mt:hover .mc{background:color-mix(in srgb,var(--k) 70%,var(--text));color:#fff;transform:translateY(-4px) scale(1.1);box-shadow:0 14px 26px -10px color-mix(in srgb,var(--k) 65%,transparent)}
 .mi{width:38px;height:38px}
 .mt p{margin:0;font-size:.98rem;font-weight:500;line-height:1.35;color:var(--text);text-align:center}
 @media (max-width:900px){.methods{grid-template-columns:repeat(3,1fr)}}
@@ -231,8 +232,8 @@ nav a:hover{color:var(--accent)}
 .btn.p:hover{background:var(--deep);border-color:var(--deep)}
 .btn.s{background:transparent;color:var(--accent)}
 .btn.s:hover{background:var(--accent-soft)}
-.btn.g{background:#1f9d6b;border-color:#1f9d6b;color:#fff}
-.btn.g:hover{background:#178757;border-color:#178757;box-shadow:0 10px 22px -10px rgba(31,157,107,.6)}
+.btn.g{background:#00b2a9;border-color:#00b2a9;color:#052b2e}
+.btn.g:hover{background:#19c4ba;border-color:#19c4ba;box-shadow:0 10px 22px -10px rgba(0,178,169,.6)}
 /* 5. interactions: focus ring, lifted cards, animated link underline */
 :focus-visible{outline:3px solid color-mix(in srgb,var(--accent) 55%,#fff);outline-offset:3px;border-radius:6px}
 .btn:focus-visible,nav a:focus-visible{border-radius:999px}
@@ -243,7 +244,7 @@ nav a:hover{color:var(--accent)}
 .hiring:hover{transform:translateY(-3px);box-shadow:0 14px 30px -16px rgba(23,61,70,.3)}
 .lead a,.nw p a,.tc p a,.hiring p a,.rintro p a,.wtxt a,.cols a{text-decoration:none;background:linear-gradient(currentColor,currentColor) 0 100%/0 1.5px no-repeat;transition:background-size .25s}
 .lead a:hover,.nw p a:hover,.tc p a:hover,.hiring p a:hover,.rintro p a:hover,.wtxt a:hover,.cols a:hover{background-size:100% 1.5px;text-decoration:none}
-.pagehead .lead a{text-decoration:underline}
+.lead a{color:inherit;font-weight:600}
 /* 6. entrance on scroll */
 .rv{opacity:0}
 .rv.in{opacity:1;animation:rvIn .65s cubic-bezier(.2,.7,.2,1) backwards}
@@ -489,7 +490,7 @@ get('research').then(d=>{
  let h='';
  if(d.headline||d.intro)h+=`<div class="rintro${d.image?'':' noimg'}"><div class="rtx">${d.subtitle?`<p class="eb">${esc(d.subtitle)}</p>`:''}${d.headline?`<h2>${esc(d.headline)}</h2>`:''}${d.intro?`<p>${mdx(d.intro)}</p>`:''}</div>${d.image?`<div class="rimg"><img src="${esc(img(d.image))}" alt=""></div>`:''}</div>`;
  const ms=d.methods||[];
- if(ms.length)h+=`<div class="msec band"><p class="eb">${esc(d.methodsTitle||'What we do')}</p><div class="methods">${ms.map((m,i)=>`<div class="mt" style="--k:var(${KC[i%5]})"><div class="mc"><svg class="mi"><use href="#${IC[m.icon]||'m-flask'}"/></svg></div><p>${esc(m.title)}</p></div>`).join('')}</div></div>`;
+ if(ms.length)h+=`<div class="msec band"><p class="eb">${esc(d.methodsTitle||'What we do')}</p>${(tag=>tag?`<p class="mtag">${esc(tag)}</p>`:'')(d.methodsTagline===undefined?'Making biomolecular complexity measurable':d.methodsTagline)}<div class="methods">${ms.map((m,i)=>`<div class="mt" style="--k:var(${KC[i%5]})"><div class="mc"><svg class="mi"><use href="#${IC[m.icon]||'m-flask'}"/></svg></div><p>${esc(m.title)}</p></div>`).join('')}</div></div>`;
  const ls=d.lines||[];
  if(ls.length)h+=`<div class="lsec">${d.linesTitle===''?'':`<p class="eb">${esc(d.linesTitle||'Questions we work on')}</p>`}${ls.map((l,i)=>`<div class="row${i%2?' alt':''}${l.image?'':' noimg'}" style="--k:${C[l.color]||C[A[i%A.length]]}">${l.image?`<div class="rimg"><img src="${esc(img(l.image))}" alt="${esc(l.title)}"></div>`:''}<div class="rtx"><h3>${esc(l.title)}</h3><p>${mdx(l.description)}</p>${l.why?`<p class="why"><b>Why it matters</b>${mdx(l.why)}</p>`:''}</div></div>`).join(dv)}</div>`;
  set('research-body',h);
